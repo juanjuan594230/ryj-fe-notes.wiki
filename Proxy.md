@@ -29,6 +29,7 @@ console.log(proxy.age);
 
 #### 原因
 > In strict mode, a false return value from the set handler will throw a TypeError exception.
+
 [https://github.com/GoogleChrome/proxy-polyfill/issues/20](https://github.com/GoogleChrome/proxy-polyfill/issues/20)
 
 [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Proxy/handler/set](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Proxy/handler/set)
